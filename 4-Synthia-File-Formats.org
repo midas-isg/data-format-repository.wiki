@@ -41,6 +41,11 @@
 |11043898|2010001231190|420659501001|1|15000|5|22|41.251952|-78.7856109|
 
 * 4.3 Synthia Person file format
+|Variable|from|Original Variable|Synthia Description|Categories|
+|--------+----+-----------------+-------------------+----------|
+|sp_id|Synthia||A numeric identifier that uniquely identifies households, persons, schools, workplaces, group quarters locations and group quarters residents throughout the entire 2010 U.S. Synthetic Population. Numeric values.|Numeric values|
+|sp_hh_id|Synthia||Identifies the household in which the person resides. This identifier links to the sp_id field in the synthi_households.txt file.||
+|serialno|PUMS|serialno|The original PUMS serial number (unique identifier). This code is used to link persons in the synth_people.txt file to the pums_p.txt file.||
 
 
 * 4.4 Sample of Synthia Person records
