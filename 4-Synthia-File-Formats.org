@@ -13,7 +13,7 @@
 |latitude|Synthia||The latitude of the household, based on geocoding.||
 |longitude|Synthia||The longitude of the household, based on geocoding.||
 
-Race of the householder CATEGORY SUPPLEMENTARY TABLE
+** Race of the householder CATEGORY SUPPLEMENTARY TABLE
 |Code|Meaning|
 |----+-------|
 |1|White alone|
