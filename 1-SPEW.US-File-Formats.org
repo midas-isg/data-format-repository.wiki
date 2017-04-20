@@ -29,5 +29,11 @@ Notes:
 |H|1|1198038|101|8100|1|11001001002|11001001002-10|-77.07230586|38.93349841|
 
 * 1.3 SPEW.US Person file format
+|Variable|from|# of chars|Longer variable name|Categories|
+|--------+----+----------+--------------------+----------|
+|SYNTHETIC_PID|SPEW||Syneco created (and defined) variable||
+|school_id|SPEW||Syneco created (and defined) variable||
+|workplace_id|SPEW||Syneco created (and defined) variable||
+
 
 * 1.4 Sample of SPEW.US Person records
