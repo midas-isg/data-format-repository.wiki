@@ -1,10 +1,30 @@
-[https://www2.census.gov/acs2011_5yr/summaryfile/ACS_2007-2011_SF_Tech_Doc.pdf](https://www2.census.gov/acs2011_5yr/summaryfile/ACS_2007-2011_SF_Tech_Doc.pdf)
+[[https://www2.census.gov/acs2011_5yr/summaryfile/ACS_2007-2011_SF_Tech_Doc.pdf]]
 
 * 4.1 Synthia Household file format
 |Variable|from|Original Variable|Synthia Description|Categories|
 |--------+----+-----------------+-------------------+----------|
 |sp_id|Synthia||A numeric identifier that uniquely identifies households, persons, schools, workplaces, group quarters locations and group quarters residents throughout the entire 2010 U.S. Synthetic Population.|Numeric values|
+|serialno|PUMS|serialno|This is the PUMS standard serialno field, which is the PUMS unique identifier for households within states.||
+|stcotrbg|Synthia||The state, county, tract, and block group FIPS code of the household.||
+|hh_race|PUMS|RAC1P|The coded race of the householder. PUMS Description: Recoded detailed race code  Notes: The RAC1P variable for the householder (RELATE = 01) in each selected household is determined to be the race of the household. Even though this is a person-level characteristic, it was used at the household level to enable the use of race as a selection category in the IPF procedure.|See inset|
+|hh_income|PUMS|HINCP|The household income PUMS Description: Household income (past 12 months)|Bbbbbbbb .N/A(GQ/vacant) -59999 .Loss of -$59,999 or more 1 .$1 or break even 000000002-999999999 .Total household income in dollars .(Components are rounded)|
+|hh_size|PUMS|NP|The number of persons in the household PUMS Description: Number of person records following|00 .Vacant unit  01 .One person record (one person in household or any person in group quarters)  02-20 .Number of person records (number of persons in household)|
+|hh_age|PUMS|AGEP|The age of the head of household. PUMS Description: age  Notes: The AGEP variable for the householder (RELATE = 01) in each selected household is the householder age. It is attached to the [prefix]_synth_households.txt file because this field was used in selecting households in the IPF procedure.|00 .Under 1 year  01-99 .1 to 99 years (Top-coded)|
+|latitude|Synthia||The latitude of the household, based on geocoding.||
+|longitude|Synthia||The longitude of the household, based on geocoding.||
 
+Race of the householder CATEGORY SUPPLEMENTARY TABLE
+|Code|Meaning|
+|----+-------|
+|1|White alone|
+|2|Black or African American alone|
+|3|American Indian alone|
+|4|Alaska Native alone|
+|5|American Indian and Alaska Native tribes specified; or American Indian or Alaska native|
+|6|Asian alone|
+|7|Native Hawaiian or Other Pacific Islander alone|
+|8|Some other race alone|
+|9|Two or more major race groups|
 
 * 4.2 Sample of Synthia Household records
 
