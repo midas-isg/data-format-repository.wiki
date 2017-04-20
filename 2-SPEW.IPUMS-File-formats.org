@@ -14,3 +14,7 @@
 |latitude|SPEW||Syneco created (and defined) variable|latitude in WGS 84 format|
 
 * 2.2 Sample of SPEW.IPUMS Person records
+
+* 2.3 SPEW.IPUMS Person format
+
+* 2.4 Sample of SPEW.IPUMS Person records
