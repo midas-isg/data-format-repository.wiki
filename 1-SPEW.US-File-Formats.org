@@ -15,8 +15,8 @@ Notes:
     1. The value of Variable RT is always "H"
 
 * 1.2 Sample of SPEW.US Household records
-|RTTYPE|SERIALNO|puma_id|HINCP|NPplace_id|SYNTHETIC_HID|longitude|latitude|
-|------+--------+-------+-----+----------+-------------+---------+--------|
+|RT|TYPE|SERIALNO|puma_id|HINCP|NP|place_id|SYNTHETIC_HID|longitude|latitude|
+|--+----+--------+-------+-----+--+--------+-------------+---------+--------|
 |H|1|556735|101|4000|1|11001001002|11001001002-1|-77.07266072|38.93369325|
 |H|1|653063|101|0|1|11001001002|11001001002-2|-77.07217508|38.93354134|
 |H|1|420581|101|4000|1|11001001002|11001001002-3|-77.07238662|38.93355548|
