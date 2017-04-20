@@ -1,0 +1,15 @@
+1.1 SPEW.US Household File
+|Variable|from|# of chars|Longer variable name|Numeric Range or Categories|
+|--------+----+----------+--------------------+---------------------------|
+|RT|ACS|1|Record Type| H .Housing Record or Group Quarters Unit|
+|TYPE|ACS|1|Type of unit|1 .Housing unit 2 .Institutional group quarters 3 .Noninstitutional group quarters|
+|SERIALNO|ACS|7|Housing unit/GQ person serial number|0000001..9999999 .Unique identifier|
+|HINCP|ACS|9|Household income (past 12 months)|bbbbbbbbb .N/A(GQ/vacant) 000000000 .No household income -00059999 .Loss of -$59,999 or more -00000001..-00059998 .Loss of $1 to -$59,998 000000001 .$1 or Break even 000000002..999999999 .Total household income in dollars .(Components are rounded)|
+|NP|ACS|2|Number of person records following this housing record|00 .Vacant unit 01 .One person record (one person in household or .any person in group quarters) 02..20 .Number of person records (number of persons in .household)|
+|puma_id|SPEW||Syneco created (and defined) variable||
+|place_id|SPEW||Syneco created (and defined) variable||
+|SYNTHETIC_HID|SPEW||Syneco created (and defined) variable||
+|longitude|SPEW||Syneco created (and defined) variable|longitude in WGS 84 format|
+|latitude|SPEW||Syneco created (and defined) variable|latitude in WGS 84 format|
+Notes:
+    1. The value of Variable RT is always "H"
