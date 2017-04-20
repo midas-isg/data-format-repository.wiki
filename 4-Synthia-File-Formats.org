@@ -1,4 +1,10 @@
+[https://www2.census.gov/acs2011_5yr/summaryfile/ACS_2007-2011_SF_Tech_Doc.pdf](https://www2.census.gov/acs2011_5yr/summaryfile/ACS_2007-2011_SF_Tech_Doc.pdf)
+
 * 4.1 Synthia Household file format
+|Variable|from|Original Variable|Synthia Description|Categories|
+|--------+----+-----------------+-------------------+----------|
+|sp_id|Synthia|A numeric identifier that uniquely identifies households, persons, schools, workplaces, group quarters locations and group quarters residents throughout the entire 2010 U.S. Synthetic Population.|Numeric values|
+
 
 * 4.2 Sample of Synthia Household records
 
