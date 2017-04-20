@@ -104,6 +104,13 @@ Notes:
 |10|ADAMS ELEM SCH|010162001665|55|01|-85.967000|34.000500|-1|5|325|
 
 * 1.4 SPEW.US Workplace file format
+|Variable|from|# of chars|Description|Categories|
+|--------+----+----------+-----------+----------|
+|workplace_id|SPEW||Workplace ID||
+|stcotr|SPEW||The state, county, and  tract FIPS code||
+|employees|SPEW||The number of employees||
+|placed|SPEW||???||
+|wkb_geometry|SPEW||Geometry information in WKB encoded in hexadecimal||
 
 ** 1.4.1 Sample of SPEW.US Workplace records
 
