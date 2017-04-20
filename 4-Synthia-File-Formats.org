@@ -1,0 +1,7 @@
+* 4.1 Synthia Household file format
+
+* 4.2 Sample of Synthia Household records
+
+* 4.3 Synthia Person file format
+
+* 4.4 Sample of Synthia Person records
