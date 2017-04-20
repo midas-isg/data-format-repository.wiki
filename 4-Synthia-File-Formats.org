@@ -46,6 +46,45 @@
 |sp_id|Synthia||A numeric identifier that uniquely identifies households, persons, schools, workplaces, group quarters locations and group quarters residents throughout the entire 2010 U.S. Synthetic Population. Numeric values.|Numeric values|
 |sp_hh_id|Synthia||Identifies the household in which the person resides. This identifier links to the sp_id field in the synthi_households.txt file.||
 |serialno|PUMS|serialno|The original PUMS serial number (unique identifier). This code is used to link persons in the synth_people.txt file to the pums_p.txt file.||
+|stcotrbg|Synthia||The state, county, tract, and block group FIPS code of the person||
+|age|PUMS|AGEP|The person’s age. PUMS Description: age|00 .Under 1 year  01-99 .1 to 99 years (Top-coded)|
+|sex|PUMS|SEX|The person’s sex (duplicate of the sex attribute in the pums_p.txt file) PUMS Description: Sex of person|1 = male and 2 = female.|
+|race|PUMS|RAC1P|The persons coded race.|See inset|
+|sporder|SynthiaA||unique serial number assigned to persons within each household||
+|relate|PUMS|RELATE|The relationship of the person to the household (see Appendix B for codes). PUMS Description: Household relationship|See inset|
+|sp_school_id|Synthia||Identifier of the school to which this person is assigned. If the person is not assigned to a school, then this field will be blank.||
+|sp_work_id|Synthia||Identifier of the workplace to which this person is assigned. If the person is not assigned to a workplace, then this field will be blank.|This identifier consists of state, county, tract, and block group FIPS codes and a unique serial number added as a suffix.|
 
+** Race of the householder CATEGORY SUPPLEMENTARY TABLE
+|Code|Meaning|
+|----+-------|
+|1|White alone|
+|2|Black or African American alone|
+|3|American Indian alone|
+|4|Alaska Native alone|
+|5|American Indian and Alaska Native tribes specified; or American Indian or Alaska native|
+|6|Asian alone|
+|7|Native Hawaiian or Other Pacific Islander alone|
+|8|Some other race alone|
+|9|Two or more major race groups|
+
+** Household relationship CATEGORY SUPPLEMENTARY TABLE
+|Code|Meaning|
+|----+-------|
+|00|Reference Person|
+|01|Husband/wife|
+|02|Son/daughter|
+|03|Brother/sister|
+|04|Father/mother|
+|05|Grandchild|
+|06|In-law|
+|07|Other relative|
+|08|Roomer/boarder|
+|09|Housemate/roommate|
+|10|Unmarried partner|
+|11|Foster child|
+|12|Other nonrelative|
+|13|Institutionalized group quarters population|
+|14|Noninstitutionalized group quarters population|
 
 * 4.4 Sample of Synthia Person records
