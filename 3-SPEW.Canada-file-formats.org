@@ -1,0 +1,7 @@
+* 3.1 SPEW.Canada Household file format
+
+* 3.2 Sample of SPEW.Canada Household records
+
+* 3.3 SPEW.Canada Person file format
+
+* 3.4 Sample of SPEW.Canada Person records
