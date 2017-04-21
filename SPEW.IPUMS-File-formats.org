@@ -1,4 +1,4 @@
-* SPEW.IPUMS Household format *
+* SPEW.IPUMS Household format
 |Variable|from|# of chars|Longer variable name|Categories|
 |--------+----+----------+--------------------+----------|
 |COUNTRY|IPUMS|3|Country|COUNTRY gives the country from which the sample was drawn. The codes assigned to each country are those used by the UN Statistics Division and the ISO (International Organization for Standardization).|
@@ -13,7 +13,7 @@
 |longitude|SPEW||Syneco created (and defined) variable|longitude in WGS 84 format|
 |latitude|SPEW||Syneco created (and defined) variable|latitude in WGS 84 format|
 
-** Sample of SPEW.IPUMS Household records **
+** Sample of SPEW.IPUMS Household records
 |COUNTRY|YEAR|SERIALNO|PERSONS|puma_id|HHTYPE|PERNUM|place_id|SYNTHETIC_HID|longitude|latitude|
 |-------+----+--------+-------+-------+------+------+--------+-------------+---------+--------|
 |76|2010|1.11E-308|4|76023|3|1|cear|cear-1|-39.03380029|-6.037727135|
@@ -28,6 +28,25 @@
 |76|2010|1.11E-308|4|76023|3|1|cear|cear-10|-39.38826991|-3.683542808|
 
 
-* SPEW.IPUMS Person format *
+* SPEW.IPUMS Person format
+|Variable|from|# of chars|Longer variable label|Categories|
+|--------+----+----------+---------------------+----------|
+|SYNTHETIC_PID|SPEW||Syneco created (and defined) variable||
+|puma_id|SPEW||Syneco created (and defined) variable||
+|place_id|SPEW||Syneco created (and defined) variable|a unique identifier to the region, typically presented as string or number.|
+|SYNTHETIC_HID|SPEW||Syneco created (and defined) variable||
+|longitude|SPEW||Syneco created (and defined) variable||	
+|latitude|SPEW||Syneco created (and defined) variable||
+|COUNTRY|IPUMS|3|Country|COUNTRY gives the country from which the sample was drawn. The codes assigned to each country are those used by the UN Statistics Division and the ISO (International Organization for Standardization).|
+|YEAR|IPUMS||YEAR gives the year in which the census was taken.	Basically, the 4 digit year.  See https://international.ipums.org/international-action/variables/YEAR#codes_section|
+|SERIALNO|SPEW||It's actually SERIAL||
+|PERSONS|IPUMS|Number of persons in the household||
+|PERNUM|IPUMS|3|Person number|PERNUM numbers all persons within each household consecutively (starting with "1" for the first person record of each household). When combined with SAMPLE and SERIAL, PERNUM uniquely identifies each person in the IPUMS-International database.|
+|HHTYPE|IPUMS|2|Household classification|HHTYPE is a constructed variable that describes the composition of households.|
+|AGE|IPUMS||Age||
+|SEX|IPUMS||Sex||	
+|RACE|IPUMS||Race|may 2-digit codes, e.g., 10 White; 20 Black; 21 Black African|
+|SCHOOL|IPUMS||School attendance|Six codes|
+|INCTOT|IPUMS|7|Total income|INCTOT reports the person's total personal income from all sources in the previous month or year.|
 
-**  Sample of SPEW.IPUMS Person records **
+**  Sample of SPEW.IPUMS Person records
