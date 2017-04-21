@@ -13,7 +13,7 @@
 |latitude|Synthia||The latitude of the household, based on geocoding.||
 |longitude|Synthia||The longitude of the household, based on geocoding.||
 
-** Race of the householder CATEGORY SUPPLEMENTARY TABLE
+Race of the householder CATEGORY SUPPLEMENTARY TABLE
 |Code|Meaning|
 |----+-------|
 |1|White alone|
@@ -26,7 +26,7 @@
 |8|Some other race alone|
 |9|Two or more major race groups|
 
-* Sample of Synthia Household records
+** Sample of Synthia Household records
 |sp_id|serialno|stcotrbg|hh_race|hh_income|hh_size|hh_age|latitude|longitude|
 |-----+--------+--------+-------+---------+-------+------+--------+---------|
 |11043889|2008000608832|420659501001|1|13800|1|71|41.2504738|-78.8020092|
@@ -55,7 +55,7 @@
 |sp_school_id|Synthia||Identifier of the school to which this person is assigned. If the person is not assigned to a school, then this field will be blank.||
 |sp_work_id|Synthia||Identifier of the workplace to which this person is assigned. If the person is not assigned to a workplace, then this field will be blank.|This identifier consists of state, county, tract, and block group FIPS codes and a unique serial number added as a suffix.|
 
-** Race of the householder CATEGORY SUPPLEMENTARY TABLE
+Race of the person CATEGORY SUPPLEMENTARY TABLE
 |Code|Meaning|
 |----+-------|
 |1|White alone|
@@ -68,7 +68,7 @@
 |8|Some other race alone|
 |9|Two or more major race groups|
 
-** Household relationship CATEGORY SUPPLEMENTARY TABLE
+Household relationship CATEGORY SUPPLEMENTARY TABLE
 |Code|Meaning|
 |----+-------|
 |00|Reference Person|
@@ -87,7 +87,7 @@
 |13|Institutionalized group quarters population|
 |14|Noninstitutionalized group quarters population|
 
-* Sample of Synthia Person records
+** Sample of Synthia Person records
 |sp_id|sp_hh_id|serialno|stcotrbg|age|sex|race|sporder|relate|sp_school_id|sp_work_id|
 |-----+--------+--------+--------+---+---+----+-------+------+------------+----------|
 |164281596|11048181|2007000951052|420659503005|42|1|1|1|0||514269692|
@@ -100,3 +100,26 @@
 |164281610|11056740|2007000951052|420659510001|42|1|1|1|0||514269279|
 |164281611|11056740|2007000951052|420659510001|41|2|1|2|1||514270454|
 |164281612|11057213|2007000951052|420659510002|42|1|1|1|0||514268812|
+
+* Synthia School file format
+|Variable|from|# of chars|Synthia Description|Categories|
+|--------+----+----------+-------------------+----------|
+|sp_id|Synthia||A numeric identifier that uniquely identifies households, persons, schools, workplaces, group quarters locations and group quarters residents throughout the entire 2010 U.S. Synthetic Population.|Numeric values|
+|name|Synthia||The name of the school.|Character values|
+|stabbr|Synthia|2|The two-letter abbreviation of the state in which the school is located.|Character values|
+|address|Synthia||The physical address of the school, if known.|Character values|
+|city|Synthia||The city where the school is located.|Character values|
+|county|Synthia||The name of the county where the school is located|Character values|
+|zipcode|Synthia|5|Five-digit zip code in which the school is located.|Character values|
+|zip4|Synthia|9|The nine-digit zip code (i.e., zip code plus four digits) in which the school is located.|Character values|
+|nces_id|Synthia||A unique identifier for each school in the National Center for Education Statistics (NCES) database.|Character values|
+|total|Synthia||The total number of students enrolled in the school|Numeric values|
+|prek|Synthia||The total number of pre-kindergarteners enrolled in the school.|Numeric values|
+|kinder|Synthia||The total number of kindergarteners enrolled in the school.|Numeric values|
+|gr01_gr12|Synthia||The total number of students in grades one through twelve.|Numeric values|
+|ungraded|Synthia||The total number of students enrolled in the school whose specific grade level is unknown.|Numeric values|
+|latitude|Synthia||The latitude of the school, based on geocoding.|Numeric values|
+|longitude|Synthia||The longitude of the school, based on geocoding.|Numeric values|
+|source|Synthia||The source of the school’s information (either NCES [for public schools] or schoolinformation.com [for private schools]).|Character values|
+|stco|Synthia||State and county FIPS codes of the county and state in which the schools are located.|Character values|
+
