@@ -1,4 +1,4 @@
-* 2.1 SPEW.IPUMS Household format
+* SPEW.IPUMS Household format *
 |Variable|from|# of chars|Longer variable name|Categories|
 |--------+----+----------+--------------------+----------|
 |COUNTRY|IPUMS|3|Country|COUNTRY gives the country from which the sample was drawn. The codes assigned to each country are those used by the UN Statistics Division and the ISO (International Organization for Standardization).|
@@ -13,8 +13,21 @@
 |longitude|SPEW||Syneco created (and defined) variable|longitude in WGS 84 format|
 |latitude|SPEW||Syneco created (and defined) variable|latitude in WGS 84 format|
 
-* 2.2 Sample of SPEW.IPUMS Person records
+** Sample of SPEW.IPUMS Household records **
+|COUNTRY|YEAR|SERIALNO|PERSONS|puma_id|HHTYPE|PERNUM|place_id|SYNTHETIC_HID|longitude|latitude|
+|-------+----+--------+-------+-------+------+------+--------+-------------+---------+--------|
+|76|2010|1.11E-308|4|76023|3|1|cear|cear-1|-39.03380029|-6.037727135|
+|76|2010|1.11E-308|1|76023|1|1|cear|cear-2|-40.83657636|-3.765169927|
+|76|2010|1.11E-308|2|76023|2|1|cear|cear-3|-40.40088499|-3.35212762|
+|76|2010|1.11E-308|3|76023|3|1|cear|cear-4|-40.28523966|-3.217672739|
+|76|2010|1.11E-308|4|76023|4|1|cear|cear-5|-38.66356826|-7.55305995|
+|76|2010|1.11E-308|6|76023|6|1|cear|cear-6|-38.53377571|-5.079914078|
+|76|2010|1.11E-308|5|76023|6|1|cear|cear-7|-39.81866356|-5.649260158|
+|76|2010|1.11E-308|2|76023|4|1|cear|cear-8|-40.98889198|-3.496688124|
+|76|2010|1.11E-308|5|76023|3|1|cear|cear-9|-41.10896262|-4.561453646|
+|76|2010|1.11E-308|4|76023|3|1|cear|cear-10|-39.38826991|-3.683542808|
 
-* 2.3 SPEW.IPUMS Person format
 
-* 2.4 Sample of SPEW.IPUMS Person records
+* SPEW.IPUMS Person format *
+
+**  Sample of SPEW.IPUMS Person records **
