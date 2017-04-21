@@ -18,10 +18,10 @@
     * [Sample of SPEW.IPUMS Person records](https://github.com/midas-isg/data-format-repository/wiki/SPEW.IPUMS-File-formats#sample-of-spewipums-person-records)
 
 [SPEW.Canada file formats](https://github.com/midas-isg/data-format-repository/wiki/SPEW.Canada-file-formats)
-* [SPEW.Canada Household file format]()
-* [Sample of SPEW.Canada Household records]()
-* [SPEW.Canada Person file format]()
-* [Sample of SPEW.Canada Person records]()
+* [SPEW.Canada Household file format](https://github.com/midas-isg/data-format-repository/wiki/SPEW.Canada-file-formats#spewcanada-household-file-format)
+    * [Sample of SPEW.Canada Household records](https://github.com/midas-isg/data-format-repository/wiki/SPEW.Canada-file-formats#sample-of-spewcanada-household-records)
+* [SPEW.Canada Person file format](https://github.com/midas-isg/data-format-repository/wiki/SPEW.Canada-file-formats#spewcanada-person-file-format)
+    * [Sample of SPEW.Canada Person records](https://github.com/midas-isg/data-format-repository/wiki/SPEW.Canada-file-formats#sample-of-spewcanada-person-records)
 
 [Synthia File Formats](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats)
 * [Synthia Household file format]()
