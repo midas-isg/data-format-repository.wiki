@@ -1,7 +1,15 @@
 * SPEW.Canada Household file format
+|Variable|from|# of chars|Longer variable name|Categories|
+|--------+----+----------+--------------------+----------|
+|SERIALNO|SPEW||??? Not in dictionary||
+|puma_id|SPEW||Syneco created (and defined) variable|Probably integer|
+|place_id|SPEW||Syneco created (and defined) variable||
+|SYNTHETIC_HID|SPEW||Syneco created (and defined) variable||
+|longitude|SPEW||Syneco created (and defined) variable||	
+|latitude|SPEW||Syneco created (and defined) variable||
 
-* Sample of SPEW.Canada Household records
+** Sample of SPEW.Canada Household records
 
 * SPEW.Canada Person file format
 
-* Sample of SPEW.Canada Person records
+** Sample of SPEW.Canada Person records
