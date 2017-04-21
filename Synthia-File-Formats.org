@@ -184,6 +184,12 @@ Household relationship CATEGORY SUPPLEMENTARY TABLE
 |450047487|N|18|420659503001|41.19774|-78.8345|
 
 * Synthia Group Quarters People file format
-
+|Variable|from|Synthia Description|Categories|
+|--------+----+-------------------+----------|
+|sp_id|Synthia|A numeric identifier that uniquely identifies households, persons, schools, workplaces, group quarters locations and group quarters residents throughout the entire 2010 U.S. Synthetic Population|Numeric values|
+|sp_gq_id|Synthia|The sp_id (from the [prefix]_synth_gq.txt file) of the group quarters facility each person resides in.||
+|sporder|Synthia|A unique serial number assigned to persons within each group quarter||
+|age|Synthia|The age of this synthesized group quarters agent.||
+|sex|Synthia|The sex of this group quarters agent.|1 = male and 2 = female|
 
 ** Sample of Synthia Group Quarters People records
