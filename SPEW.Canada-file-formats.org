@@ -23,5 +23,23 @@
 |81640|825|8250038.08|8250038.08-13|-113.9783857|51.06108106|
 
 * SPEW.Canada Person file format
+|Variable|from|# of chars|Longer variable name|Numeric ranges and categories|
+|--------+----+----------+--------------------+-----------------------------|
+|SERIALNO|SPEW||!!! not found in dictionary ---||
+|SYNTHETIC_PID|SPEW||Syneco created (and defined) variable||
+|SYNTHETIC_HID|SPEW||Syneco created (and defined) variable||
+|puma_id|SPEW||Syneco created (and defined) variable||
+|place_id|SPEW||Syneco created (and defined) variable||
+|longitude|SPEW||Syneco created (and defined) variable||
+|latitude|SPEW||Syneco created (and defined) variable||
+|AGEGRP|PUMF|2|Age groups|1 - 0 to 4 years; 2 - 5 to 6; 3 - 7-9; (See inset)|
+|HRSWRK|PUMF||Hours worked|Labour: Hours worked for pay or in self-employment|
+|IMMSTAT|PUMF|1|Immigrant status|1 Non-immigrants; 2 Immigrants; 3 Non-permanent residents|
+|INCTAX|PUMF|6|Income tax paid|The value 888,888 stands for not available. The value 999,999 stands for not applicable and is applied to all persons aged less than 15 years. Otherwise, this variable could be positive or zero and is a rounded value of the amount paid by the individual in 2010. Values that would have been rounded to zero have been replaced by 1. In some cases, high values have been top coded in this file|
+|MODE|PUMF|1|Mode of transportation to work|1 Bicycle; 2 Car, truck, van as driver; 3 Motorcycle; 4 Other mode; 5 Car, truck, van as passenger; 7 Public transit; 8 Walked; 9 Not applicable|
+|OCC|PUMF||JTW: Vehicle occupancy||
+|POB|PUMF|2|Place of Birth|countries/continents sometimes See table on page 23|
+|RELIGION|PUMF||"Religion:  Aggregated Responses"||
+|SEX|PUMF||Sex|1. Female. 2. Male|
 
 ** Sample of SPEW.Canada Person records
