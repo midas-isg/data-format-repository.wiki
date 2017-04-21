@@ -160,6 +160,14 @@ Household relationship CATEGORY SUPPLEMENTARY TABLE
 |514267835|2|40.99523|-78.9965|
 
 * Synthia Group Quarters file format
+|Variable|from|Synthia Description|Categories|
+|--------+----+-------------------+----------|
+|sp_id|Synthia|A numeric identifier that uniquely identifies households, persons, schools, workplaces, group quarters locations and group quarters residents throughout the entire 2010 U.S. Synthetic Population|Numeric values|
+|gq_type|Synthia|A code indicating the type of group quarters facility.	M = military, P = prison, N = nursing home, C = college|
+|persons|Synthia|The number of synthesized persons who live in this facility.||
+|stcotrbg|Synthia|The facility’s census 2010 block group identifier,||
+|latitude|Synthia|The latitude of the facility, based on geocoding|Numeric values|
+|longitude|Synthia|The longitude of the facility, based on geocoding|Numeric values|
 
 
 ** Sample of Synthia Group Quarters records
