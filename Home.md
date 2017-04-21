@@ -11,7 +11,7 @@
 * [SPEW.US Workplace file format](https://github.com/midas-isg/data-format-repository/wiki/SPEW.US-File-Formats#spewus-workplace-file-format)
 * [Sample of SPEW.US Workplace records](https://github.com/midas-isg/data-format-repository/wiki/SPEW.US-File-Formats#sample-of-spewus-workplace-records)
 
-[SPEW.IPUMS File Formats]()
+[SPEW.IPUMS File Formats](https://github.com/midas-isg/data-format-repository/wiki/SPEW.IPUMS-File-formats)
 * [SPEW.IPUMS Household format]()
 * [Sample of SPEW.IPUMS Person records]()
 * [SPEW.IPUMS Person format]()
