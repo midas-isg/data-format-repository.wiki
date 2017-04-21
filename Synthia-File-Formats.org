@@ -123,3 +123,22 @@ Household relationship CATEGORY SUPPLEMENTARY TABLE
 |source|Synthia||The source of the school’s information (either NCES [for public schools] or schoolinformation.com [for private schools]).|Character values|
 |stco|Synthia||State and county FIPS codes of the county and state in which the schools are located.|Character values|
 
+** Sample of Synthia School records
+
+
+* Synthia Workplace file format
+
+
+** Sample of Synthia Workplace records
+
+
+* Synthia Group Quarters file format
+
+
+** Sample of Synthia Group Quarters records
+
+
+* Synthia Group Quarters People file format
+
+
+** Sample of Synthia Group Quarters People records
