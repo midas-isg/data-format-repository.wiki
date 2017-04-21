@@ -31,10 +31,10 @@
 * [Synthia School file format](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#synthia-school-file-format)
     * [Sample of Synthia School records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-school-records)
 * [Synthia Workplace file format](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#synthia-workplace-file-format)
-    *[Sample of Synthia Workplace records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-workplace-records)
+    * [Sample of Synthia Workplace records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-workplace-records)
 * [Synthia Group Quarters file format](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#synthia-group-quarters-file-format)
-    *[Sample of Synthia Group Quarters records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-group-quarters-records)
+    * [Sample of Synthia Group Quarters records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-group-quarters-records)
 * [Synthia Group Quarters People file format](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#synthia-group-quarters-people-file-format)
-    *[Sample of Synthia Group Quarters People records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-group-quarters-people-records)
+    * [Sample of Synthia Group Quarters People records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-group-quarters-people-records)
 
 []([References](https://github.com/midas-isg/data-format-repository/wiki/References))
