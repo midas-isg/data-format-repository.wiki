@@ -193,3 +193,15 @@ Household relationship CATEGORY SUPPLEMENTARY TABLE
 |sex|Synthia|The sex of this group quarters agent.|1 = male and 2 = female|
 
 ** Sample of Synthia Group Quarters People records
+|sp_id|sp_gq_id|sporder|age|sex|
+|-----+--------+-------+---+---|
+|940001069|450040313|1|86|2|
+|940001070|450040313|2|77|2|
+|940001071|450040313|3|70|2|
+|940001072|450040313|4|84|2|
+|940001073|450040313|5|90|2|
+|940001074|450040313|6|75|2|
+|940001075|450040313|7|89|2|
+|940001076|450040313|8|98|2|
+|940001077|450040313|9|86|2|
+|940001087|450040313|10|90|2|
