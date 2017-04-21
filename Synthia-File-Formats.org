@@ -137,9 +137,13 @@ Household relationship CATEGORY SUPPLEMENTARY TABLE
 |450129160|HICKORY GROVE EL SCH|PA|||JEFFERSON COUNTY|||420432005231|605|0|0|605||41.167313|-79.085924|NCES|42065|
 |450120306|EAST FOREST EL SCH|PA|||FOREST COUNTY|||420828006160|552|440|10|102||41.472626|-79.121872|NCES|42053|
 
-
 * Synthia Workplace file format
-
+|Variable|from|Synthia Description|Categories|
+|--------+----+-------------------+----------|
+|sp_id|Synthia|A numeric identifier that uniquely identifies schools, workplaces, persons, and group quarters throughout the entire 2010 U.S. Synthetic Population.||
+|workers|Synthia|Number of workers assigned to the workplace.||
+|latitude|Synthia|The latitude of the workplace, based on geocoding.|Numeric values|
+|longitude|Synthia|The longitude of the workplace, based on geocoding.|Numeric values|
 
 ** Sample of Synthia Workplace records
 
