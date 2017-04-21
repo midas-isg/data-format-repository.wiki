@@ -169,9 +169,19 @@ Household relationship CATEGORY SUPPLEMENTARY TABLE
 |latitude|Synthia|The latitude of the facility, based on geocoding|Numeric values|
 |longitude|Synthia|The longitude of the facility, based on geocoding|Numeric values|
 
-
 ** Sample of Synthia Group Quarters records
-
+|sp_id|gq_type|persons|stcotrbg|latitude|longitude|
+|-----+-------+-------+--------+--------+---------|
+|450004650|C|148|420659512002|40.9474|-78.9881|
+|450004651|C|20|420659513002|40.94201|-78.9714|
+|450008460|P|79|420659506001|41.16818|-79.0549|
+|450022046|P|17|420659506001|41.16234|-79.0117|
+|450030495|N|141|420659505002|41.1537|-79.0955|
+|450030496|N|189|420659506001|41.16277|-79.057|
+|450036345|N|34|420659513002|40.94414|-78.9687|
+|450040313|N|45|420659501002|41.24599|-78.7876|
+|450042411|N|33|420659513002|40.9427|-78.9769|
+|450047487|N|18|420659503001|41.19774|-78.8345|
 
 * Synthia Group Quarters People file format
 
