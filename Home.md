@@ -6,6 +6,10 @@
 * [Sample of SPEW.US Household records](https://github.com/midas-isg/data-format-repository/wiki/SPEW.US-File-Formats#sample-of-spewus-household-records)
 * [SPEW.US Person file format](https://github.com/midas-isg/data-format-repository/wiki/SPEW.US-File-Formats#spewus-person-file-format)
 * [Sample of SPEW.US Person records](https://github.com/midas-isg/data-format-repository/wiki/SPEW.US-File-Formats#sample-of-spewus-person-records)
+* [SPEW.US School file format](https://github.com/midas-isg/data-format-repository/wiki/SPEW.US-File-Formats#spewus-school-file-format)
+* [Sample of SPEW.US Public School records](https://github.com/midas-isg/data-format-repository/wiki/SPEW.US-File-Formats#sample-of-spewus-public-school-records)
+* [SPEW.US Workplace file format](https://github.com/midas-isg/data-format-repository/wiki/SPEW.US-File-Formats#spewus-workplace-file-format)
+* [Sample of SPEW.US Workplace records](https://github.com/midas-isg/data-format-repository/wiki/SPEW.US-File-Formats#sample-of-spewus-workplace-records)
 
 [SPEW.IPUMS File Formats]()
 * [SPEW.IPUMS Household format]()
