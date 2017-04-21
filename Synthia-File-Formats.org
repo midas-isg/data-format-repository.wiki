@@ -146,7 +146,18 @@ Household relationship CATEGORY SUPPLEMENTARY TABLE
 |longitude|Synthia|The longitude of the workplace, based on geocoding.|Numeric values|
 
 ** Sample of Synthia Workplace records
-
+|sp_id|workers|latitude|longitude|
+|-----+-------+--------+---------|
+|514265741|25|41.19023|-79.3677|
+|514402646|2|41.43171|-78.7416|
+|514270578|2|41.09753|-78.8623|
+|514265933|7|41.19014|-79.3971|
+|514268461|2|40.91255|-79.0005|
+|513935092|6|40.65783|-79.3205|
+|513933820|376|40.60668|-79.188|
+|514567179|15|42.12717|-80.0789|
+|514271525|49|41.13363|-78.7614|
+|514267835|2|40.99523|-78.9965|
 
 * Synthia Group Quarters file format
 
