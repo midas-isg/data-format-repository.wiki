@@ -1,1 +1,1 @@
-# [EpiCaseMap 1.2]() (Under Construction) #
+# [EpiCaseMap 1.2](https://github.com/midas-isg/data-format-repository/wiki/EpiCaseMap-1.2) #
