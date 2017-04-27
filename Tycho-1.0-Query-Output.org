@@ -1,7 +1,15 @@
 * Tycho 1.0 query output format
-|year|week|loc|state|country|loc_type|number|event|
-|----+----+---+-----+-------+--------+------+-----|
-|year of report|week of year (out of 52)|city name (e.g., Pittsburgh)|state abbreviation (e.g., PA)|country (US)|city or state|number of reports|cases or deaths|
+
+|Variable|Description|
+|--------+-----------|
+|year|year of report|
+|week|week of year (out of 52)|
+|loc|city name (e.g., Pittsburgh)|
+|state|state abbreviation (e.g., PA)|
+|country|country (US)|
+|loc_type|city or state|
+|number|number of reports|
+|event|cases or deaths|
 
 ** Sample of Tycho 1.0 query output
 |year|week|loc|state|country|loc_type|number|event|
