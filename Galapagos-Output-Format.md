@@ -1,3 +1,5 @@
+_This wiki is under construction_
+
 Galapagos reads scenarios and realizations that are written in the Galapagos output format. The details of this specific output format are defined below.
 
 ## Understanding the file format
