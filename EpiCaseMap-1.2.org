@@ -1,6 +1,6 @@
 * EpiCaseMap 1.2 formats
 
-** Coordinate format
+** Coordinates format
 |Variable|Description|
 |--------+-----------|
 |time|YYYY-MM-DD|
@@ -8,7 +8,7 @@
 |longitude|longitudinal coordinate|
 |VALUE|quantitative amount (such as number of reports, cases, or deaths)|
 
-*** Sample of Coordinate format
+*** Sample of Coordinates format
 |time|latitude|longitude|VALUE|
 |----+--------+---------+-----|
 |1928-01-02|32.613208|-86.73307858325191|97|
