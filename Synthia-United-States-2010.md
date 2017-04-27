@@ -11,4 +11,5 @@
     * [Sample of Synthia Group Quarters records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-group-quarters-records)
 * [Synthia Group Quarters People file format](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#synthia-group-quarters-people-file-format)
     * [Sample of Synthia Group Quarters People records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-group-quarters-people-records)
-[References](https://github.com/midas-isg/data-format-repository/wiki/References)
+
+* [References](https://github.com/midas-isg/data-format-repository/wiki/References)
