@@ -1,9 +1,7 @@
-# SPEW and SYNTHIA File Formats #
+# Contents #
+## [SPEW 1.2.0](https://github.com/midas-isg/data-format-repository/wiki/SPEW-1.2.0) ##
 
-## Contents ##
-### [SPEW 1.2.0](https://github.com/midas-isg/data-format-repository/wiki/SPEW-1.2.0) ###
-
-### Synthia ###
+## Synthia ##
 [Synthia File Formats](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats)
 * [Synthia Household file format](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#synthia-household-file-format)
     * [Sample of Synthia Household records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-household-records)
