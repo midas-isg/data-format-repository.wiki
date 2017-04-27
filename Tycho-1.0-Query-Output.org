@@ -1,0 +1,18 @@
+* Tycho 1.0 Query Output
+|year|week|loc|state|country|loc_type|number|event|
+|----+----+---+-----+-------+--------+------+-----|
+|year of report|week of year|city name (e.g., Pittsburgh)|state abbreviation (e.g., PA)|country (US)|city or state|number of reports|cases or deaths|
+
+* Sample of Tycho 1.0 Query Output
+|year|week|loc|state|country|loc_type|number|event|
+|----+----+---+-----+-------+--------+------+-----|
+|1980|1|NEW YORK CITY|NY|US|STATE|1|CASES|
+|1980|1|MICHIGAN|MI|US|STATE|2|CASES|
+|1980|1|WISCONSIN|WI|US|STATE|10|CASES|
+|1980|1|IOWA|IA|US|STATE|1|CASES|
+|1980|1|NEBRASKA|NE|US|STATE|1|CASES|
+|1980|1|KENTUCKY|KY|US|STATE|2|CASES|
+|1980|1|TEXAS|TX|US|STATE|1|CASES|
+|1980|1|NEVADA|NV|US|STATE|1|CASES|
+|1980|1|CALIFORNIA|CA|US|STATE|5|CASES|
+|1980|1|HAWAII|HI|US|STATE|2|CASES|
