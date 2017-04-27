@@ -1,0 +1,31 @@
+(UNDER CONSTRUCTION)
+* EpiCaseMap 1.2 formats
+
+** Coordinate format
+|time|latitude|longitude|VALUE|
+|----+--------+---------+-----|
+|YYYY-MM-DD|latitudinal coordinate|longitudinal coordinate|quantitative amount (such as number of reports, cases, or deaths)|
+
+*** Sample of Coordinate format
+|time|latitude|longitude|VALUE|
+|----+--------+---------+-----|
+|1928-01-02|32.613208|-86.73307858325191|97|
+|1928-01-02|28.059363345391496|-81.66735362548246|3|
+|1928-01-02|34.1647393148876|-106.04517464483752|62|
+|1928-01-02|43.8715903425476|-72.7721714308103|1|
+|1928-01-02|46.681627999999996|-109.34110685676336|1|
+|1928-01-02|35.829606|-86.31847021528151|578|
+|1928-01-02|35.31025222722655|-97.21718943837823|114|
+|1928-01-02|41.51873571294534|-72.66186510346652|71|
+|1928-01-02|33.625731|-80.57138678911357|731|
+|1928-01-02|39.738783|-89.45145678564707|38|
+
+** Apollo Location Services ID format
+|time|als_id|value|
+|----+------+-----|
+|YYYY-MM-DD|Apollo Location Services ID|quantitative amount (such as number of reports, cases, or deaths)|
+
+*** Sample of Apollo Location Services ID format
+|time|als_id|value|
+|----+------+-----|
+||
