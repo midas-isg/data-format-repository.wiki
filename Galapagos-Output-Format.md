@@ -51,5 +51,7 @@ The reason we recommending using the standards proposed in that file is that it 
 
 The standards proposed in the above file are derived from the Apollo XSD, which can be found here: https://raw.githubusercontent.com/ApolloDev/apollo-xsd-and-types/master/src/main/resources/apollo_types_3.1.0.xsd
 
+## Output granularity
+If your simulator output file is tracking all variables in a complicated model, the output files will end up being VERY large.  Galapagos has capabilities to handle large file sizes, but it is probably a good idea to only include the information that you want to track.  It is up to the simulator developer to decide the level of output that they will provide.
 
 
