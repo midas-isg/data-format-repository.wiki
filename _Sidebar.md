@@ -39,3 +39,8 @@
     * [Sample of Synthia Group Quarters People records](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats#sample-of-synthia-group-quarters-people-records)
 
 []([References](https://github.com/midas-isg/data-format-repository/wiki/References))
+
+### Tycho 1.0 ###
+[Tycho 1.0 query output](https://github.com/midas-isg/data-format-repository/wiki/Tycho-1.0-Query-Output)
+* [Tycho 1.0 query output format](https://github.com/midas-isg/data-format-repository/wiki/Tycho-1.0-Query-Output#tycho-10-query-output-format)
+* [Sample of Tycho 1.0 query output](https://github.com/midas-isg/data-format-repository/wiki/Tycho-1.0-Query-Output#sample-of-tycho-10-query-output)
