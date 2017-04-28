@@ -1,1 +1,1 @@
-# [Synthia United States 2010](https://github.com/midas-isg/data-format-repository/wiki/Synthia-United-States-2010) #
+# [United States 2010](https://github.com/midas-isg/data-format-repository/wiki/Synthia-United-States-2010) #
