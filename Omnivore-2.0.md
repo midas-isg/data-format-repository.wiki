@@ -1,7 +1,7 @@
 _This wiki is under construction._
 
 
-# Omnivore output format
+# Omnivore 2.0 output format
 Omnivore reads case count reports from health agencies and converts these files into a standard data format. The details of this specific output format are defined below.
 
 ## Understanding the file format
