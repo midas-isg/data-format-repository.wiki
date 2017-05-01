@@ -1,11 +1,11 @@
 * SPEW.US Household File
 |Variable|from|# of chars|Longer variable name|Numeric Range or Categories|
 |--------+----+----------+--------------------+---------------------------|
-|RT|ACS|1|Record Type| H .Housing Record or Group Quarters Unit|
-|TYPE|ACS|1|Type of unit|1 .Housing unit 2 .Institutional group quarters 3 .Noninstitutional group quarters|
-|SERIALNO|ACS|7|Housing unit/GQ person serial number|0000001..9999999 .Unique identifier|
-|HINCP|ACS|9|Household income (past 12 months)|bbbbbbbbb .N/A(GQ/vacant) 000000000 .No household income -00059999 .Loss of -$59,999 or more -00000001..-00059998 .Loss of $1 to -$59,998 000000001 .$1 or Break even 000000002..999999999 .Total household income in dollars .(Components are rounded)|
-|NP|ACS|2|Number of person records following this housing record|00 .Vacant unit 01 .One person record (one person in household or .any person in group quarters) 02..20 .Number of person records (number of persons in .household)|
+|RT|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|Record Type| H .Housing Record or Group Quarters Unit|
+|TYPE|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|Type of unit|1 .Housing unit 2 .Institutional group quarters 3 .Noninstitutional group quarters|
+|SERIALNO|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|7|Housing unit/GQ person serial number|0000001..9999999 .Unique identifier|
+|HINCP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|9|Household income (past 12 months)|bbbbbbbbb .N/A(GQ/vacant) 000000000 .No household income -00059999 .Loss of -$59,999 or more -00000001..-00059998 .Loss of $1 to -$59,998 000000001 .$1 or Break even 000000002..999999999 .Total household income in dollars .(Components are rounded)|
+|NP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|2|Number of person records following this housing record|00 .Vacant unit 01 .One person record (one person in household or .any person in group quarters) 02..20 .Number of person records (number of persons in .household)|
 |puma_id|SPEW||Syneco created (and defined) variable||
 |place_id|SPEW||Syneco created (and defined) variable||
 |SYNTHETIC_HID|SPEW||Syneco created (and defined) variable||
@@ -39,24 +39,24 @@ Notes:
 |SYNTHETIC_HID|SPEW||Syneco created (and defined) variable|Is this the Housing identifier????|
 |longitude|SPEW||Syneco created (and defined) variable||
 |latitude|SPEW||Syneco created (and defined) variable||
-|RT|ACS|1|Record Type|P .Person Record|
-|TYPE|ACS|1|Type of unit|1 .Housing unit 2 .Institutional group quarters 3 .Noninstitutional group quarters|
-|SERIALNO|ACS|7|Housing unit/GQ person serial number|0000001..9999999 .Unique identifier|
-|HINCP|ACS|9|Household income (past 12 months)|bbbbbbbbb .N/A(GQ/vacant) 000000000 .No household income -00059999 .Loss of -$59,999 or more -00000001..-00059998 .Loss of $1 to -$59,998 000000001 .$1 or Break even 000000002..999999999 .Total household income in dollars .(Components are rounded)|
-|NP|ACS|2|Number of person records following this housing record||
-|ST|ACS|2|State code|see page 1 and 2 of data dictionary|
-|SEX|ACS|1|Sex|1 .Male 2 .Female|
-|AGEP|ACS|2|Age|00 .Under 1 year 01..99 .1 to 99 years (Top-coded***)|
-|SCH|ACS|1|School enrollment|b .N/A (less than 3 years old) 1 .No, has not attended in the last 3 months 2 .Yes, public school or public college 3 .Yes, private school or college or home school |
-|SCHG|ACS|2|Grade level attending|bb .N/A (not attending school) 01 .Nursery school/preschool 02 .Kindergarten 03 .Grade 1 04 .Grade 2 05 .Grade 3 06 .Grade 4 07 .Grade 5 08 .Grade 6 09 .Grade 7 10 .Grade 8 11 .Grade 9 12 .Grade 10 13 .Grade 11 14 .Grade 12 15 .College undergraduate years (freshman to senior) 16 .Graduate or professional school beyond a bachelor's degree|
-|RELP|ACS|2|Relationship|00 .Reference person 01 .Husband/wife 02 .Biological son or daughter 03 .Adopted son or daughter 04 .Stepson or stepdaughter 05 .Brother or sister 06 .Father or mother 07 .Grandchild 08 .Parent-in-law 09 .Son-in-law or daughter-in-law 10 .Other relative 11 .Roomer or boarder 12 .Housemate or roommate 13 .Unmarried partner 41 14 .Foster child 15 .Other nonrelative 16 .Institutionalized group quarters population 17 .Noninstitutionalized group quarters population|
-|HISP|ACS|2|Recoded detailed Hispanic origin|01 .Not Spanish/Hispanic/Latino 02 .Mexican 03 .Puerto Rican 04 .Cuban 05 .Dominican 06 .Costa Rican 07 .Guatemalan 08 .Honduran 09 .Nicaraguan 10 .Panamanian 11 .Salvadoran 12 .Other Central American 13 .Argentinean 14 .Bolivian 15 .Chilean 16 .Colombian 17 .Ecuadorian 18 .Paraguayan 19 .Peruvian 20 .Uruguayan 21 .Venezuelan 22 .Other South American 23 .Spaniard 24 .All Other Spanish/Hispanic/Latino|
-|ESR|ACS|1|Employment status record|b .N/A (less than 16 years old); 1 .Civilian employed, at work; 2 .Civilian employed, with a job but not at work; 3. Unemployed; 4 .Armed forces, at work; 5 .Armed forces, with a job but not at work; 6 .Not in labor force|
-|PINCP|ACS|7|Total person's income (signed)|bbbbbbb .N/A (less than 15 years old) 0000000 .None -019999 .Loss of $19999 or more (Rounded & bottom-coded .components) -000001..-019998 .Loss $1 to $19998 (Rounded components) 0000001 .$1 or break even 0000002..9999999 .$2 to $9999999 (Rounded & top-coded components)|
-|NATIVITY|ACS|1|Nativity|1 .Native 2 .Foreign born|
-|OCCP|ACS|4|Occupation recodefor 2012 and later based on 2010 OCC codes|see pp 88-98 in data dictionary|
-|POBP|ACS|3|Place of birth (Recode)|see pp 99-103 in data dictionary|
-|RAC1P|ACS|1|Recoded detailed race code|1 .White alone 2 .Black or African American alone 3 .American Indian alone 4 .Alaska Native alone 5 .American Indian and Alaska Native tribes specified; or American .Indian or Alaska Native, not specified and no other races 6 .Asian alone 7 .Native Hawaiian and Other Pacific Islander alone 8 .Some Other Race alone 9 .Two or More Races|
+|RT|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|Record Type|P .Person Record|
+|TYPE|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|Type of unit|1 .Housing unit 2 .Institutional group quarters 3 .Noninstitutional group quarters|
+|SERIALNO|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|7|Housing unit/GQ person serial number|0000001..9999999 .Unique identifier|
+|HINCP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|9|Household income (past 12 months)|bbbbbbbbb .N/A(GQ/vacant) 000000000 .No household income -00059999 .Loss of -$59,999 or more -00000001..-00059998 .Loss of $1 to -$59,998 000000001 .$1 or Break even 000000002..999999999 .Total household income in dollars .(Components are rounded)|
+|NP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|2|Number of person records following this housing record||
+|ST|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|2|State code|see page 1 and 2 of data dictionary|
+|SEX|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|Sex|1 .Male 2 .Female|
+|AGEP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|2|Age|00 .Under 1 year 01..99 .1 to 99 years (Top-coded***)|
+|SCH|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|School enrollment|b .N/A (less than 3 years old) 1 .No, has not attended in the last 3 months 2 .Yes, public school or public college 3 .Yes, private school or college or home school |
+|SCHG|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|2|Grade level attending|bb .N/A (not attending school) 01 .Nursery school/preschool 02 .Kindergarten 03 .Grade 1 04 .Grade 2 05 .Grade 3 06 .Grade 4 07 .Grade 5 08 .Grade 6 09 .Grade 7 10 .Grade 8 11 .Grade 9 12 .Grade 10 13 .Grade 11 14 .Grade 12 15 .College undergraduate years (freshman to senior) 16 .Graduate or professional school beyond a bachelor's degree|
+|RELP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|2|Relationship|00 .Reference person 01 .Husband/wife 02 .Biological son or daughter 03 .Adopted son or daughter 04 .Stepson or stepdaughter 05 .Brother or sister 06 .Father or mother 07 .Grandchild 08 .Parent-in-law 09 .Son-in-law or daughter-in-law 10 .Other relative 11 .Roomer or boarder 12 .Housemate or roommate 13 .Unmarried partner 41 14 .Foster child 15 .Other nonrelative 16 .Institutionalized group quarters population 17 .Noninstitutionalized group quarters population|
+|HISP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|2|Recoded detailed Hispanic origin|01 .Not Spanish/Hispanic/Latino 02 .Mexican 03 .Puerto Rican 04 .Cuban 05 .Dominican 06 .Costa Rican 07 .Guatemalan 08 .Honduran 09 .Nicaraguan 10 .Panamanian 11 .Salvadoran 12 .Other Central American 13 .Argentinean 14 .Bolivian 15 .Chilean 16 .Colombian 17 .Ecuadorian 18 .Paraguayan 19 .Peruvian 20 .Uruguayan 21 .Venezuelan 22 .Other South American 23 .Spaniard 24 .All Other Spanish/Hispanic/Latino|
+|ESR|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|Employment status record|b .N/A (less than 16 years old); 1 .Civilian employed, at work; 2 .Civilian employed, with a job but not at work; 3. Unemployed; 4 .Armed forces, at work; 5 .Armed forces, with a job but not at work; 6 .Not in labor force|
+|PINCP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|7|Total person's income (signed)|bbbbbbb .N/A (less than 15 years old) 0000000 .None -019999 .Loss of $19999 or more (Rounded & bottom-coded .components) -000001..-019998 .Loss $1 to $19998 (Rounded components) 0000001 .$1 or break even 0000002..9999999 .$2 to $9999999 (Rounded & top-coded components)|
+|NATIVITY|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|Nativity|1 .Native 2 .Foreign born|
+|OCCP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|4|Occupation recodefor 2012 and later based on 2010 OCC codes|see pp 88-98 in data dictionary|
+|POBP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|3|Place of birth (Recode)|see pp 99-103 in data dictionary|
+|RAC1P|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|Recoded detailed race code|1 .White alone 2 .Black or African American alone 3 .American Indian alone 4 .Alaska Native alone 5 .American Indian and Alaska Native tribes specified; or American .Indian or Alaska Native, not specified and no other races 6 .Asian alone 7 .Native Hawaiian and Other Pacific Islander alone 8 .Some Other Race alone 9 .Two or More Races|
 
 Notes:
     1 Variable RT always takes the value “P”
