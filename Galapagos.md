@@ -1,1 +1,1 @@
-[v2.0](https://github.com/midas-isg/data-format-repository/wiki/Galapagos-Output-Format)
+# [v2.0](https://github.com/midas-isg/data-format-repository/wiki/Galapagos-Output-Format)
