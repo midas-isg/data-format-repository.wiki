@@ -78,7 +78,7 @@ Notes:
 * SPEW.US School file format
 |Variable|from|NCES Variable|# of chars|NCES description|Categories|
 |--------+----+-------------+----------+----------------+----------|
-||SPEW||||Integer counter|
+|(blank column name)|SPEW||||Integer counter|
 |School|NCES|School Name||The name of the school.||
 |ID|NCES|School ID - NCES Assigned||This is the five digit number used by NCES to identify a school. Together with the NCES Agency ID, it uniquely identifies a school.||
 |CoNo|NCES|County Number|2-3|This is the three digit American National Standards Institute (ANSI) code for the county, formally known as the Federal Information Processing Standards (FIPS), based on the location city (LCITY) of the school. Together with the state ANSI/FIPS code, it uniquely identifies each county. For more information on ANSI codes go to: http://www.census.gov/geo/www/ansi/ansi.html||
