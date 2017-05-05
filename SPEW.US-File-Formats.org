@@ -36,9 +36,9 @@ Notes:
 |workplace_id|SPEW||Workplace ID. Links workplace and school files||
 |puma_id|SPEW|| United States Public Use Microdata Area (PUMA) ID, defined by US Census | Column TRACTCE of the following table [[http://data.olympus.psc.edu/syneco/spew_1.2.0/geographies/usa_lookup.csv][usa_geography]]|
 |place_id|SPEW||United States Tract ID, defined by US Census| Concatenation of columns STATEFP, COUNTYFP, and TRACECE of the following table [[http://data.olympus.psc.edu/syneco/spew_1.2.0/geographies/usa_lookup.csv][usa_geography]]|
-|SYNTHETIC_HID|SPEW||Syneco created (and defined) variable| Household ID. Links household and person files|
-|longitude|SPEW||Syneco created (and defined) variable|longitude in WGS 84 format|
-|latitude|SPEW||Syneco created (and defined) variable|latitude in WGS 84 format|
+|SYNTHETIC_HID|SPEW||Household ID. Links household and person files| |
+|longitude|SPEW||longitude in WGS 84 format||
+|latitude|SPEW||latitude in WGS 84 format||
 |RT|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|Record Type|P .Person Record|
 |TYPE|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|1|Type of unit|1 .Housing unit 2 .Institutional group quarters 3 .Noninstitutional group quarters|
 |SERIALNO|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|7|Housing unit/GQ person serial number|0000001..9999999 .Unique identifier|
