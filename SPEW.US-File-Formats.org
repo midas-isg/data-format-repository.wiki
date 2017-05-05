@@ -8,7 +8,7 @@
 |NP|[[https://usa.ipums.org/usa/resources/codebooks/DataDict2013.pdf][ACS]]|2|Number of person records following this housing record|00 .Vacant unit 01 .One person record (one person in household or .any person in group quarters) 02..20 .Number of person records (number of persons in .household)|
 |puma_id|SPEW|| United States Public Use Microdata Area (PUMA) ID, defined by US Census | Column TRACTCE of the following table [[http://data.olympus.psc.edu/syneco/spew_1.2.0/geographies/usa_lookup.csv][usa_geography]]|
 |place_id|SPEW||United States Tract ID, defined by US Census| Concatenation of columns STATEFP, COUNTYFP, and TRACECE of the following table [[http://data.olympus.psc.edu/syneco/spew_1.2.0/geographies/usa_lookup.csv][usa_geography]]|
-|SYNTHETIC_HID|SPEW|| Unique ID for SPEW generated household | place_id + ID|
+|SYNTHETIC_HID|SPEW|| Unique ID for SPEW generated household | place_id + unique integer per file |
 |longitude|SPEW||longitude in WGS 84 format||
 |latitude|SPEW||latitude in WGS 84 format||
 Notes:
