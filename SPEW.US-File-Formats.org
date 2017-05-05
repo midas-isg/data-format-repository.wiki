@@ -109,7 +109,7 @@ Notes:
 |workplace_id|SPEW||Workplace ID||
 |stcotr|SPEW||The state, county, and  tract FIPS code||
 |employees|SPEW||The number of employees||
-|placed|SPEW||???||
+|placed|SPEW||Esri defined variable ||
 |wkb_geometry|SPEW||Geometry information in WKB encoded in hexadecimal||
 
 ** Sample of SPEW.US Workplace records
