@@ -1,12 +1,12 @@
 * SPEW.Canada Household file format
 |Variable|from|# of chars|Longer variable name|Categories|
 |--------+----+----------+--------------------+----------|
-|SERIALNO|SPEW||??? Not in dictionary||
-|puma_id|SPEW||Syneco created (and defined) variable|Probably integer|
+|SERIALNO|SPEW||Original ID for Canada Microdata ||
+|puma_id|SPEW||Superset of population generated| 462: Montreal 535: Toronto 825: Calgary 835: Edmonton 933: Vancouver 999: Other |
 |place_id|SPEW||Syneco created (and defined) variable||
-|SYNTHETIC_HID|SPEW||Syneco created (and defined) variable||
-|longitude|SPEW||Syneco created (and defined) variable||	
-|latitude|SPEW||Syneco created (and defined) variable||
+|SYNTHETIC_HID|SPEW||a unique household identifier within the synthetic ecosystem. All records with the same SYNTHETIC_HID have the same household.||
+|longitude|SPEW||longitude in WGS 84 format||	
+|latitude|SPEW||latitude in WGS 84 format||
 
 ** Sample of SPEW.Canada Household records
 |SERIALNO|puma_id|place_id|SYNTHETIC_HID|longitude|latitude|
