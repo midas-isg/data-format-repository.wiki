@@ -44,7 +44,7 @@ Race of the householder CATEGORY SUPPLEMENTARY TABLE
 |Variable|from|Original Variable|Synthia Description|Categories|
 |--------+----+-----------------+-------------------+----------|
 |sp_id|Synthia||A numeric identifier that uniquely identifies households, persons, schools, workplaces, group quarters locations and group quarters residents throughout the entire 2010 U.S. Synthetic Population. Numeric values.|Numeric values|
-|sp_hh_id|Synthia||Identifies the household in which the person resides. This identifier links to the sp_id field in the synthi_households.txt file.||
+|sp_hh_id|Synthia||Identifies the household in which the person resides. This identifier links to the sp_id field in the synth_households.txt file.||
 |serialno|PUMS|serialno|The original PUMS serial number (unique identifier). This code is used to link persons in the synth_people.txt file to the pums_p.txt file.||
 |stcotrbg|Synthia||The state, county, tract, and block group FIPS code of the person||
 |age|PUMS|AGEP|The person’s age. PUMS Description: age|00 .Under 1 year  01-99 .1 to 99 years (Top-coded)|
