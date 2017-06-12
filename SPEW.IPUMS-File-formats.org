@@ -38,9 +38,9 @@
 |longitude|SPEW||longitude in WGS 84 format||
 |latitude|SPEW||latitude in WGS 84 format||
 |COUNTRY|IPUMS|3|Country|COUNTRY gives the country from which the sample was drawn. The codes assigned to each country are those used by the UN Statistics Division and the ISO (International Organization for Standardization).|
-|YEAR|IPUMS||YEAR gives the year in which the census was taken.	Basically, the 4 digit year.  See https://international.ipums.org/international-action/variables/YEAR#codes_section|
+|YEAR|IPUMS||YEAR gives the year in which the census was taken.	Basically, the 4 digit year.  See https://international.ipums.org/international-action/variables/YEAR#codes_section||
 |SERIALNO|SPEW||ID from original IPUMS microdata||
-|PERSONS|IPUMS|Number of persons in the household||
+|PERSONS|IPUMS|Number of persons in the household|||
 |PERNUM|IPUMS|3|Person number|PERNUM numbers all persons within each household consecutively (starting with "1" for the first person record of each household). When combined with SAMPLE and SERIAL, PERNUM uniquely identifies each person in the IPUMS-International database.|
 |HHTYPE|IPUMS|2|Household classification|HHTYPE is a constructed variable that describes the composition of households.|
 |AGE|IPUMS||Age||
